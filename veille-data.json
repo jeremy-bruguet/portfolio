@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-30T19:13:29.775438+00:00",
+  "generatedAt": "2026-12-02T02:30:18.426588+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-      "date": "2026-11-30T00:00:00+00:00",
+      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+      "date": "2026-12-01T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
