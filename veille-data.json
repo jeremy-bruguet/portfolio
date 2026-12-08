@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T15:39:49.234177+00:00",
+  "generatedAt": "2026-12-08T18:26:42.398051+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (04 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-      "date": "2026-12-04T00:00:00+00:00",
+      "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "date": "2026-12-08T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "summary": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
