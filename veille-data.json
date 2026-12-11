@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T22:44:30.286649+00:00",
+  "generatedAt": "2026-12-11T23:30:30.907969+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
-      "date": "2026-12-10T00:00:00+00:00",
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "date": "2026-12-11T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
