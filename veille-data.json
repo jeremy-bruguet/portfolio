@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T21:36:54.277243+00:00",
+  "generatedAt": "2026-12-15T01:43:46.108453+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-      "date": "2026-12-11T00:00:00+00:00",
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+      "date": "2026-12-14T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
+      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse de risques pour prioriser l'application...",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
