@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T12:45:51.785898+00:00",
+  "generatedAt": "2026-12-19T12:07:57.623012+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-      "date": "2026-12-17T00:00:00+00:00",
+      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+      "date": "2026-12-18T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
+      "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
