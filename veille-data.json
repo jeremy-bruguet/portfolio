@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T15:21:37.365761+00:00",
+  "generatedAt": "2026-12-22T14:00:22.237110+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-      "date": "2026-12-18T00:00:00+00:00",
+      "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+      "date": "2026-12-21T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une augmentation des compromissions de...",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
