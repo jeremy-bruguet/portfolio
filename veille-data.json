@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T13:49:20.000847+00:00",
+  "generatedAt": "2026-12-24T13:53:39.414302+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
-      "date": "2026-12-22T00:00:00+00:00",
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "date": "2026-12-24T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
