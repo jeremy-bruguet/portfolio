@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T15:00:37.803790+00:00",
+  "generatedAt": "2026-12-30T14:19:19.940489+00:00",
   "sources": [
     "CERT-FR / ANSSI"
   ],
   "items": [
     {
-      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
-      "date": "2026-12-28T00:00:00+00:00",
+      "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+      "date": "2026-12-30T00:00:00+00:00",
       "source": "CERT-FR / ANSSI",
-      "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
       "kind": "Dernière publication officielle du CERT-FR"
     }
   ],
